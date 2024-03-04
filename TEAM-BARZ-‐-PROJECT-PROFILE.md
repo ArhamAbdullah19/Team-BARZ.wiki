@@ -5,8 +5,11 @@
 **GROUP MEMBERS:**
 
 Arham Abdullah
+
 Zagah Kabari Kamene
+
 Viban Berinyuy Litika
+
 
 **PROJECT TITLE:** Engine Room Safety and Maintenance System
 
@@ -20,14 +23,21 @@ Fire detection and suppression system using sprinklers/CO2
 **REQUIRED SENSORS:**
 
 Light detection
+
 Temperature sensor
+
 Flame detection
+
 Vibration detection
 
 **ACTUATORS**
 
 Flashing LEDS
+
 RGB LEDS
+
 Push button
+
 Buzzer
+
 Relay
