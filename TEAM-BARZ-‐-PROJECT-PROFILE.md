@@ -22,22 +22,15 @@ Fire detection and suppression system using sprinklers/CO2
 
 **REQUIRED SENSORS:**
 
-Light detection
-
-Temperature sensor
-
-Flame detection
-
-Vibration detection
+1. Light detection
+2. Temperature sensor
+3. Flame detection
+4. Vibration detection
 
 **ACTUATORS**
 
-Flashing LEDS
-
-RGB LEDS
-
-Push button
-
-Buzzer
-
-Relay
+1. Flashing LEDS
+1. RGB LEDS
+1. Push button
+1. Buzzer
+1. Relay
