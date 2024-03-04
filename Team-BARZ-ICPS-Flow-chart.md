@@ -3,7 +3,7 @@
 
 Vibration Sensor system for engine monitoring
 
-[VibrationSensor.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/14486852/VibrationSensor.pdf)
+[vibration sensor.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/14487366/vibration.sensor.pdf)
 
 Light detection system for efficient engine performance
 
