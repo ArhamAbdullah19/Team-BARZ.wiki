@@ -1,0 +1,18 @@
+ The Flow chart for the sensor systems included in the Engine Room Safety and Maintenance System are as follows:
+
+
+Vibration Sensor system for engine monitoring
+
+[VibrationSensor.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/14486852/VibrationSensor.pdf)
+
+Light detection system for efficient engine performance
+
+[lightdetection.drawio.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/14486854/lightdetection.drawio.pdf)
+
+Temperature sensor and cooling water supply system for optimum working conditions
+
+[temperaturesensor.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/14486941/temperaturesensor.pdf)
+
+Flame detection system for fire prevention
+
+[FDSS Draft 2.drawio.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/14487333/FDSS.Draft.2.drawio.pdf)
