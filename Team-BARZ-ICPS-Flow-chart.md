@@ -14,5 +14,4 @@ Temperature sensor and cooling water supply system for optimum working condition
 [temperaturesensor.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/14486941/temperaturesensor.pdf)
 
 Flame detection system for fire prevention
-
-[FIRE DETECTION FLOW CHART .drawio[1].pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/15277567/FIRE.DETECTION.FLOW.CHART.drawio.1.pdf)
+[Fire Detection Flow Chart.drawio.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/15277576/Fire.Detection.Flow.Chart.drawio.pdf)
