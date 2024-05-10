@@ -15,4 +15,4 @@ Temperature sensor and cooling water supply system for optimum working condition
 
 Flame detection system for fire prevention
 
-[FDSS Draft 2.drawio.pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/14487333/FDSS.Draft.2.drawio.pdf)
+[FIRE DETECTION FLOW CHART .drawio[1].pdf](https://github.com/ArhamAbdullah19/Team-BARZ/files/15277567/FIRE.DETECTION.FLOW.CHART.drawio.1.pdf)
