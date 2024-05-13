@@ -18,7 +18,7 @@ Viban Berinyuy Litika
 To design a system that regulates engine room temperatures based of the heat emission from machinery.
 Optimize Engine Operational parameters and performance for efficient fuel burning by measuring obscurity of the smoke and generating an alert.
 Vibration analysis of the engine for preventive maintenance.
-Fire detection and suppression system using sprinklers/CO2.
+Fire detection and suppression system for early detection of fire and rapid response.
 
 **REQUIRED SENSORS:**
 
