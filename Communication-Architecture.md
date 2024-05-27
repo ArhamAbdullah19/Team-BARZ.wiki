@@ -3,4 +3,5 @@
 ![WhatsApp Image 2024-05-27 at 02 43 44_f6f65aac](https://github.com/ArhamAbdullah19/Team-BARZ/assets/162123520/b5e4b346-e100-4f10-954f-babf2e3b254b)
 
 
-![drawio](https://github.com/ArhamAbdullah19/Team-BARZ/assets/162124395/cf15629e-e08b-40d5-8544-2f8f7fe305b3)
+
+![BARZ COMMUNICATION ARCHITECTURE](https://github.com/ArhamAbdullah19/Team-BARZ/assets/162095079/073b4b90-2d85-4b8c-b5bb-3a904072e61c)
