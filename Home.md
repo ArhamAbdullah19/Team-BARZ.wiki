@@ -1,4 +1,4 @@
-Welcome to the Team-BARZ 
+Welcome to Team-BARZ 
 
 We strive to create a future where ship engine rooms are safer, more efficient, and operate with unparalleled trust, by utilizing ICPS and Smart Contracts
 
