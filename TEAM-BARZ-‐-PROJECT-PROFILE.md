@@ -11,7 +11,7 @@ Zagah Kabari Kamene
 Viban Berinyuy Litika
 
 
-**PROJECT TITLE:** Engine Room Safety and Maintenance System
+**PROJECT TITLE:** Engine Room Safety and Maintenance System - Smart Engine Room
 
 **DESCRIPTION:**
 
