@@ -4,4 +4,4 @@
 
 
 
-![BARZ COMMUNICATION ARCHITECTURE](https://github.com/ArhamAbdullah19/Team-BARZ/assets/162095079/073b4b90-2d85-4b8c-b5bb-3a904072e61c)
+       ![BARZ COMMUNICATION ARCHITECTURE](https://github.com/ArhamAbdullah19/Team-BARZ/assets/162095079/073b4b90-2d85-4b8c-b5bb-3a904072e61c)
